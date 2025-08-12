@@ -1,0 +1,128 @@
+*{
+    background-color: rgb(239, 248, 255);
+    margin: 0;
+    
+}
+
+@font-face {
+  font-family: 'Bynk';
+  src: url('fonts/PICKYSIDE.otf') format('opentype')
+  
+}
+
+#container{
+    display:flex;
+    flex-direction: column;
+    
+}
+
+#con1{
+
+    background-image: url("adrian-swancar-tiTN0N_Z9tI-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat:no-repeat;
+    width: 500px;
+    height:auto;
+
+}
+#inner{
+    background-image: url("odin-lined.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-color:  rgba(0, 0, 0, 0.5);
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+    margin-top: 140px;
+    
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    height:100vh
+
+}
+h1{
+    margin: 30px 0 20px 40px;
+    font-size: xx-large;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#inner-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding:40px;
+    margin-top: 60px;
+    font-size: small;
+    border: solid;
+    box-shadow: rgba(101, 101, 101, 0.961);
+    border-color:  rgb(231, 233, 234);
+    width: 600px;
+    background-color: #f8fbff;
+}
+
+#inner-container1, #inner-container2,#inner-container3{
+    display: flex;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+button{
+    margin: 20px 0 20px 40px;
+    width: 140px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(91, 185, 183);
+    color: #fff;
+    border: rgb(218, 232, 244) solid;
+}
+
+#inner1, #inner3, #inner5{
+    margin-right: 100px;
+    background-color: #fff;
+}
+
+#inner2, #inner4, #inner6{
+    background-color: #fff;
+}
+
+label, input{
+    background-color: #f8fbff;
+}
+#log-in{
+    margin-left: 40px;
+}
+#odin{
+   
+    margin-left: 270px;
+    background-color:rgba(0, 0, 0, 0.0);
+    color: #fff;
+    font-family: 'Bynk', sans-serif;
+    font-size:20vh;
+  
+
+    
+}
+#para{
+    margin-left: 40px;
+
+}
+a{
+    color:#38c4d3 ;
+}
+input{
+    border:#E5E7EB solid;
+    border-radius: 5px;
+}
+input:invalid{
+    border-color: rgb(177, 106, 106);
+}
+input:focus {
+  border: 2px solid rgb(59, 132, 205);
+  box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+  outline: none;
+}
+
